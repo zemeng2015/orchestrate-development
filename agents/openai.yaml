@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orchestrate Development"
+  short_description: "Coordinate scoped multi-agent sprints with independent review."
+  default_prompt: "Use $orchestrate-development to plan and execute this development work with the smallest appropriate agent mode, scoped task contracts, independent review, and final integration verification."
